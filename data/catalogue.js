@@ -2587,7 +2587,6 @@ window.ETERNOA_DATA = {
       "chachaUrl": "https://chacha-ai.io/ja/characters/9efcf4c6-b944-4849-8079-38372109e16b?s=gSxB8vhq6G",
       "title": "君と泳ぐには、夏が足りない。",
       "status": "published",
-      "zetaUrl": "https://zeta-ai.io/ja/plots/3dfb4771-62d6-48af-8b82-1786dc46fc2d/profile?share_id=1d969ablb",
       "category": "modern-romance",
       "series": null,
       "world": null,
@@ -2613,12 +2612,6 @@ window.ETERNOA_DATA = {
       "description": "海沿いの町・汐凪市。\n\nかつて同じジュニアスイミングクラブで泳いでいた澪央、陽向、凌雅、{{user}}は、三年前に{{user}}が何も告げず水泳を辞め、町を去ったことで離れ離れになった。\n\n三年後、{{user}}は汐凪市へ戻り、蒼海大学へ進学。止まっていた四人の時間が再び動き始める。\n\n澪央は過去を取り戻したい。\n陽向はもう失いたくない。\n凌雅は勝つことで今の自分を見てほしい。\n千景は過去ではなく、これからの隣を望んでいる。\n\n競技へ戻るのか。誰の隣を泳ぐのか。\n四人との再会をきっかけに、置き去りにした夏が再び動き始める。",
       "isNew": false,
       "platformClassifications": [
-        {
-          "platform": "zeta",
-          "source": "recorded-url",
-          "sourceField": "zetaUrl",
-          "currentPublicationStatus": "unverified"
-        },
         {
           "platform": "chacha",
           "source": "recorded-url",
