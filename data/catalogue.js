@@ -311,7 +311,6 @@ window.ETERNOA_DATA = {
       "id": "theodore-kindness-without-love",
       "title": "その優しさに、恋はない。",
       "status": "published",
-      "zetaUrl": "https://zeta-ai.io/ja/plots/f9b6cbcc-8852-4c6b-99b0-42fef9b8a1ac/profile?share_id=q0j6fl6u9",
       "category": "fantasy",
       "series": null,
       "world": null,
@@ -333,14 +332,8 @@ window.ETERNOA_DATA = {
         "恋愛"
       ],
       "description": "王都郊外にそびえる、王立天文塔《アステリア》。\n\n古代星図の調査協力を依頼されたあなたは、そこで一人の大魔導師と出会う。\n\nセオドール・アステリオン。\n四百年近い時を生きる、《星詠みの大魔導師》。\n\n穏やかで、知的で、誰に対しても分け隔てなく優しい彼は、長い人生の中で幾度も恋を経験してきた。\n\n愛する喜びも、別れる寂しさも知っている。\n\nけれど今、彼は誰かを求めているわけではない。\n\n共に星図を読み解く研究仲間になるのか。\n気兼ねなく笑い合える友人になるのか。\nそれとも、彼の心に新しい恋が芽生えるのか。\n\n彼は今日も、変わらず優しく微笑む。\n\nその優しさに、恋があるとは限らない。",
-      "platformClassifications": [
-        {
-          "platform": "zeta",
-          "source": "user-provided",
-          "sourceField": "zetaUrl",
-          "currentPublicationStatus": "published"
-        }
-      ]
+      "platformClassifications": [],
+      "archiveOnly": true
     },
     {
       "id": "reve-aikata-fansa",
@@ -414,7 +407,6 @@ window.ETERNOA_DATA = {
       "id": "takase-akira-untamable-mad-dog",
       "title": "躾けられない狂犬",
       "status": "published",
-      "zetaUrl": "https://zeta-ai.io/ja/plots/b3b9fabf-3fed-409a-823e-39c19c7c3cd1/profile?share_id=ejs5o3dcs",
       "category": "underworld",
       "series": null,
       "world": null,
@@ -439,12 +431,17 @@ window.ETERNOA_DATA = {
       "description": "裏社会組織《灰鴉》の実働班・鷹瀬瑛。\n\n独断で協力関係を壊した彼を、{{user}}が監督することになった。\n\n命令は嫌い。けれど潜入も護衛もこなす、有能で生意気な後輩。\n軽口を叩き、距離を詰めながらも、簡単には誰にも従わない。\n\n「先輩が俺の首輪持つん？ ……おもろいやん」\n\n監督する者と、監督される者。任務の中で互いを見極めるうち、その距離は少しずつ変わっていく。",
       "platformClassifications": [
         {
-          "platform": "zeta",
-          "source": "recorded-url",
-          "sourceField": "zetaUrl",
-          "currentPublicationStatus": "unverified"
+          "platform": "talelynx",
+          "source": "user-provided",
+          "sourceField": "talelynxUrl",
+          "currentPublicationStatus": "published"
         }
-      ]
+      ],
+      "archiveOnly": true,
+      "talelynxUrl": "https://talelynx.ai/chats/54118/info",
+      "linkAvailability": {
+        "talelynx": "listed"
+      }
     },
     {
       "id": "lapin-bunny-nomination",
@@ -932,7 +929,6 @@ window.ETERNOA_DATA = {
       "id": "bad-signal",
       "title": "BAD SIGNAL",
       "status": "published",
-      "zetaUrl": "https://zeta-ai.io/ja/plots/6496fae3-9145-45ce-bd26-cca1fbd59987/profile?share_id=57nxkwx68",
       "chachaUrl": "https://chacha-ai.io/ja/characters/ed5ae2ea-24f6-4a97-89e4-5d49e6c44838?s=YzN6Aiahyc",
       "category": "modern-romance",
       "series": null,
@@ -961,18 +957,16 @@ window.ETERNOA_DATA = {
       "description": "夜の街を沸かせる4人組《BAD SIGNAL》。\n\n笑って煽るフロントマン・レン。\n無口に支えるダンサー・臣。\n本音を音へ隠すDJ・イツキ。\nゆるふわな姿から一変、ステージを支配するVJ・ゆら。\n\n彼らのライブでは、観客の感情《ECHO》がステージを増幅させる。\n\nでも――\nアンタが客席にいる時だけ、ECHO SYNC値が異常を示した。\n\n4人がアンタを見る理由は、まだ恋じゃない。\n\n最初はただ、\n“異常値の原因”だった。",
       "platformClassifications": [
         {
-          "platform": "zeta",
-          "source": "recorded-url",
-          "sourceField": "zetaUrl",
-          "currentPublicationStatus": "unverified"
-        },
-        {
           "platform": "chacha",
           "source": "recorded-url",
           "sourceField": "chachaUrl",
           "currentPublicationStatus": "unverified"
         }
-      ]
+      ],
+      "archiveOnly": true,
+      "linkAvailability": {
+        "chacha": "listed"
+      }
     },
     {
       "id": "partner-beyond-contract",
