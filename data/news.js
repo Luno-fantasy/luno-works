@@ -1,5 +1,17 @@
 window.ETERNOA_NEWS = [
   {
+    "id": "release-cedric-20261129",
+    "publishedAt": "2026-11-29",
+    "category": "RELEASE",
+    "title": "『婚約破棄されたので王太子を置いていきます』公開",
+    "body": "舞踏会で婚約破棄を告げられ、王宮を去る侯爵令嬢。彼女が本当にいなくなったとき、完璧だった王太子セドリックは余裕を失い、元婚約者を追いかける。二人の物語をZETAで公開しました。",
+    "status": "published",
+    "relatedWorkIds": [
+      "cedric-crown-prince-broken-engagement"
+    ],
+    "externalUrl": null
+  },
+  {
     "id": "release-shiramine-shizuki-20261126",
     "publishedAt": "2026-11-26",
     "category": "RELEASE",

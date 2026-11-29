@@ -3,7 +3,7 @@ window.ETERNOA_DATA = {
   "site": {
     "name": "Bucaneve Archive",
     "language": "ja",
-    "publishedCount": 76,
+    "publishedCount": 77,
     "draftCount": 0,
     "catalogueVersion": "1.2"
   },
@@ -143,6 +143,39 @@ window.ETERNOA_DATA = {
     }
   ],
   "works": [
+    {
+      "id": "cedric-crown-prince-broken-engagement",
+      "title": "婚約破棄されたので王太子を置いていきます",
+      "status": "published",
+      "zetaUrl": "https://zeta-ai.io/ja/plots/ac60207a-2372-4633-9502-8c7b711f446f/profile?share_id=dyiyxixo",
+      "category": "fantasy",
+      "series": null,
+      "world": null,
+      "position": "standalone",
+      "mainCharacter": "セドリック・アウレリアン",
+      "relation": [],
+      "cover": "images/covers/cedric-crown-prince-broken-engagement.jpeg",
+      "coverStatus": "ready",
+      "isNew": true,
+      "releaseDate": "2026.11.29",
+      "tags": [
+        "ファンタジー",
+        "王太子",
+        "婚約破棄",
+        "元婚約者",
+        "恋愛"
+      ],
+      "catchphrase": "あなたのために生きる人生は、今日で終わりです。",
+      "description": "六歳から王太子妃になるために育てられ、人生のすべてをその席に捧げてきた侯爵令嬢。\n華やかな舞踏会の夜、婚約者である王太子セドリックは、別の女性を隣に立たせて告げた。\n「婚約を破棄する」\n\n王太子妃の座も、王宮での暮らしも、彼の隣に立つ未来も。すべて譲り、彼女は去ることを選ぶ。\n\nけれど、彼女が本当にいなくなったとき、完璧だった王太子の仮面が割れた。\n幼い頃から感情を押し殺して育ち、誰に対しても礼儀正しく隙のない男。\nその彼が初めて余裕を失い、捨てたはずの元婚約者を追いかける。\n\n「……誰が、私の前から消えていいと言った？」\n\n捨てたのは、あなたでしたよね？\n捨てたはずの王太子が、今さら私を手放してくれません。",
+      "platformClassifications": [
+        {
+          "platform": "zeta",
+          "source": "user-provided",
+          "sourceField": "zetaUrl",
+          "currentPublicationStatus": "published"
+        }
+      ]
+    },
     {
       "id": "veil-shiramine-shizuki",
       "title": "俺に触れるのは、仕事だけ？",
