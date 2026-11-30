@@ -11,7 +11,8 @@
     "portrait": "lux-artist.webp",
     "catchphrase": "君にだけ、|ファンサじゃない。",
     "work": {"title":"マネージャーさん、俺に恋してよ。","intro":"何万人も|虜にしてきた俺が、|君一人を落とせない。","platform":"ZETA","status":"published","links":[
-      {"platform":"ZETA","url":"https://zeta-ai.io/ja/plots/725cfe14-3577-4b1b-9d7e-83330423fdcd/profile?share_id=0pvbghrga"}
+      {"platform":"ZETA","url":"https://zeta-ai.io/ja/plots/725cfe14-3577-4b1b-9d7e-83330423fdcd/profile?share_id=0pvbghrga"},
+      {"platform":"ChaCha","url":"https://chacha-ai.io/ja/characters/8db3c58a-5d7e-4e2b-85e0-3faba482c084?s=n0TSVGaZAj"}
     ]}
   },
   {
@@ -27,7 +28,8 @@
     "catchphrase": "役の感情を|鮮やかに生きる。",
     "feature": "noir-cover.webp",
     "work": {"title":"愛してる、は役の台詞。","intro":"何度も愛を|演じてきた俺が、|君への恋だけ|演じられない。","platform":"ZETA","status":"published","links":[
-      {"platform":"ZETA","url":"https://zeta-ai.io/ja/plots/78f0e66a-8e50-42a7-a520-eba69e09996d/profile?share_id=hay5w6vs9"}
+      {"platform":"ZETA","url":"https://zeta-ai.io/ja/plots/78f0e66a-8e50-42a7-a520-eba69e09996d/profile?share_id=hay5w6vs9"},
+      {"platform":"ChaCha","url":"https://chacha-ai.io/ja/characters/b9e8ada7-f5fe-479c-9ebf-810b42b78dce?s=zDhmLuk9M2"}
     ]}
   },
   {

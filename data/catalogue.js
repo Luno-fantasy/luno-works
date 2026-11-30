@@ -272,8 +272,15 @@ window.ETERNOA_DATA = {
           "source": "user-provided",
           "sourceField": "zetaUrl",
           "currentPublicationStatus": "published"
+        },
+        {
+          "platform": "chacha",
+          "source": "user-provided",
+          "sourceField": "chachaUrl",
+          "currentPublicationStatus": "published"
         }
-      ]
+      ],
+      "chachaUrl": "https://chacha-ai.io/ja/characters/b9e8ada7-f5fe-479c-9ebf-810b42b78dce?s=zDhmLuk9M2"
     },
     {
       "id": "lux-amagi-yo-manager",
@@ -305,8 +312,15 @@ window.ETERNOA_DATA = {
           "source": "user-provided",
           "sourceField": "zetaUrl",
           "currentPublicationStatus": "published"
+        },
+        {
+          "platform": "chacha",
+          "source": "user-provided",
+          "sourceField": "chachaUrl",
+          "currentPublicationStatus": "published"
         }
-      ]
+      ],
+      "chachaUrl": "https://chacha-ai.io/ja/characters/8db3c58a-5d7e-4e2b-85e0-3faba482c084?s=n0TSVGaZAj"
     },
     {
       "id": "gard-fenrick-iron-fang",
