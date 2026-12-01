@@ -44,7 +44,8 @@
     "catchphrase": "ロックとダンスで、|観客を熱狂させる。",
     "feature": "raze-cover.webp",
     "work": {"title":"俺を躍らせてみろよ、先生。","intro":"挑発したのは|俺の方。^先に本気に|なったのも、|俺だった。","platform":"ZETA","status":"published","links":[
-      {"platform":"ZETA","url":"https://zeta-ai.io/ja/plots/efd578d6-a371-49ae-96ae-0ece392ef6ef/profile?share_id=tlzp326y"}
+      {"platform":"ZETA","url":"https://zeta-ai.io/ja/plots/efd578d6-a371-49ae-96ae-0ece392ef6ef/profile?share_id=tlzp326y"},
+      {"platform":"ChaCha","url":"https://chacha-ai.io/ja/characters/34fc455c-1481-451f-bf21-7a025f585e24?s=22U6h13rhr"}
     ]}
   },
   {
@@ -59,7 +60,8 @@
     "catchphrase": "音楽と映像で、|幻想的なステージを。",
     "feature": "veil-cover.webp",
     "work": {"title":"俺に触れるのは、仕事だけ？","intro":"メイクを|落としても、|君がいい。","platform":"ZETA","status":"published","links":[
-      {"platform":"ZETA","url":"https://zeta-ai.io/ja/plots/45482001-8582-4585-b735-994ec840f0d0/profile?share_id=68o0cqyuk"}
+      {"platform":"ZETA","url":"https://zeta-ai.io/ja/plots/45482001-8582-4585-b735-994ec840f0d0/profile?share_id=68o0cqyuk"},
+      {"platform":"ChaCha","url":"https://chacha-ai.io/ja/characters/178c2481-c8aa-4833-a835-8dbbb2d5f6d6?s=Ju7z1LDqvN"}
     ]}
   },
   {

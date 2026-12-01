@@ -206,8 +206,15 @@ window.ETERNOA_DATA = {
           "source": "user-provided",
           "sourceField": "zetaUrl",
           "currentPublicationStatus": "published"
+        },
+        {
+          "platform": "chacha",
+          "source": "user-provided",
+          "sourceField": "chachaUrl",
+          "currentPublicationStatus": "published"
         }
-      ]
+      ],
+      "chachaUrl": "https://chacha-ai.io/ja/characters/178c2481-c8aa-4833-a835-8dbbb2d5f6d6?s=Ju7z1LDqvN"
     },
     {
       "id": "raze-kiryu-jin",
@@ -239,8 +246,15 @@ window.ETERNOA_DATA = {
           "source": "user-provided",
           "sourceField": "zetaUrl",
           "currentPublicationStatus": "published"
+        },
+        {
+          "platform": "chacha",
+          "source": "user-provided",
+          "sourceField": "chachaUrl",
+          "currentPublicationStatus": "published"
         }
-      ]
+      ],
+      "chachaUrl": "https://chacha-ai.io/ja/characters/34fc455c-1481-451f-bf21-7a025f585e24?s=22U6h13rhr"
     },
     {
       "id": "noir-mikado-reiji",
