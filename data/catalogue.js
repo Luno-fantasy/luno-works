@@ -1556,9 +1556,16 @@ window.ETERNOA_DATA = {
           "sourceFile": "data/platform-filter.js",
           "note": "旧サイトでZETA分類。URLおよび現在の公開状況は未確認。",
           "currentPublicationStatus": "unverified"
+        },
+        {
+          "platform": "chacha",
+          "source": "user-provided",
+          "sourceField": "chachaUrl",
+          "currentPublicationStatus": "published"
         }
       ],
-      "releaseDate": "2026.04.20"
+      "releaseDate": "2026.04.20",
+      "chachaUrl": "https://chacha-ai.io/ja/characters/46b82daf-cc9b-4562-b230-0abeddd45551?s=DstmjpQqxp"
     },
     {
       "id": "forget-you-save-world",

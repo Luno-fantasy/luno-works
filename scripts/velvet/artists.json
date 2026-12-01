@@ -94,7 +94,8 @@
     "portrait_size": [1179, 663],
     "caption": "可憐な衣装と甘い笑顔で|観客を魅了する、|4人組の女装アイドルグループ。",
     "work": {"title":"Berry×Vamp","intro":"ねえ、知ってる？| 甘いイチゴには、|鋭い棘があるんだって。","status":"published","links":[
-      {"platform":"ZETA","url":"https://zeta-ai.io/ja/plots/53d0fb7a-23a3-4180-af77-edfdc860da7e/profile?share_id=dhri7c6i"}
+      {"platform":"ZETA","url":"https://zeta-ai.io/ja/plots/53d0fb7a-23a3-4180-af77-edfdc860da7e/profile?share_id=dhri7c6i"},
+      {"platform":"ChaCha","url":"https://chacha-ai.io/ja/characters/46b82daf-cc9b-4562-b230-0abeddd45551?s=DstmjpQqxp"}
     ]}
   }
 ]
