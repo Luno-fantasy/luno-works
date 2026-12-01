@@ -2029,7 +2029,6 @@ window.ETERNOA_DATA = {
     },
     {
       "id": "doctor-felone-heart",
-      "chachaUrl": "https://chacha-ai.io/ja/characters/df371b98-375d-43ba-8f96-614813a15136?s=62jkrtLoVI",
       "title": "白衣の先生は、フェローネの心臓。",
       "status": "published",
       "category": "underworld",
@@ -2059,12 +2058,6 @@ window.ETERNOA_DATA = {
           "platform": "zeta",
           "source": "recorded-url",
           "sourceField": "zetaUrl",
-          "currentPublicationStatus": "unverified"
-        },
-        {
-          "platform": "chacha",
-          "source": "recorded-url",
-          "sourceField": "chachaUrl",
           "currentPublicationStatus": "unverified"
         }
       ],
