@@ -1,5 +1,12 @@
 window.ETERNOA_MUSIC=[
   {
+    "title": "IDOLISM",
+    "kind": "album",
+    "id": "idolism",
+    "cover": "images/music/idolism.jpg",
+    "url": "https://suno.com/s/g8vWTdjcWonQkbSy"
+  },
+  {
     "title": "TWELVE SHADES",
     "kind": "album",
     "id": "twelve-shades",
