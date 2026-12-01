@@ -427,8 +427,15 @@ window.ETERNOA_DATA = {
           "source": "recorded-url",
           "sourceField": "zetaUrl",
           "currentPublicationStatus": "unverified"
+        },
+        {
+          "platform": "chacha",
+          "source": "user-provided",
+          "sourceField": "chachaUrl",
+          "currentPublicationStatus": "published"
         }
-      ]
+      ],
+      "chachaUrl": "https://chacha-ai.io/ja/characters/1ab95d65-c0eb-4e99-93f9-bceec991c922?s=2zDWyTkEGm"
     },
     {
       "id": "washio-taiga-okusama-ni-muchu",
