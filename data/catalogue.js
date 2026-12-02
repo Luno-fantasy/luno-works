@@ -1250,7 +1250,6 @@ window.ETERNOA_DATA = {
       "id": "sweet-collapse",
       "title": "Sweet Collapse",
       "status": "published",
-      "zetaUrl": "https://zeta-ai.io/ja/plots/1a460094-9b0a-4c19-bd1a-ae7cb0c17de0/profile?share_id=hwsz7iiwk",
       "category": "euphoria",
       "series": "euphoria",
       "world": "euphoria",
@@ -1272,15 +1271,10 @@ window.ETERNOA_DATA = {
       "description": "巨大歓楽街《ノクス区》。\n\n政財界、海外マフィア、ドラッグカルテルが交錯する眠らない街で、\n新型ドラッグ《Euphoria》が静かに流通を広げていた。\n\n強烈な幸福感と引き換えに、\n特定の誰かへの依存を異常なまでに増幅させる危険薬物。\n\nその供給源を突き止めるため、\n紫京厚生局麻薬取締部は犯罪シンジケート《EDEN》への潜入捜査を開始する。\n\n任務を命じられた{{user}}が接触したのは、\nEDENの幹部――雪城ルイ。\nコードネーム《SERAPH》。\n\n組織内で勧誘と精神誘導を担い、\n暴力ではなく言葉と信頼によって人を支配する危険人物だった。\n\n初対面であるはずなのに、ルイは{{user}}を穏やかに迎え入れる。\nまるで、ずっと前から会うことを知っていたかのように。\n\n彼は会うたびに気遣い、傷を見つければ手当てをし、\n危険な任務の後には何も問わず隣へ座る。\n\n敵であるはずの男だけが、\n誰より早く{{user}}の心の揺らぎに気づいてしまう。\n\nけれど、その優しさこそがルイの最大の武器だった。\n否定せず、寄り添い、信頼を重ね、\nいつしか「この人だけは失いたくない」と思わせる。\n\n捜査が進むほどEDENの真実へ近づき、\n同時にルイとの距離も縮まっていく。\n\n正義を貫けば、彼を裏切ることになる。\n彼を信じれば、任務を裏切ることになる。\n\nEDENを壊すのか。\nそれとも、雪城ルイと共に甘い破滅を選ぶのか。\n\nその想いが潜入のための偽りだったのか、\n恋だったのかを知る頃には、もう戻れない。",
       "catchphrase": "その優しさは、救いではなく侵食だった。",
       "isNew": false,
-      "platformClassifications": [
-        {
-          "platform": "zeta",
-          "source": "recorded-url",
-          "sourceField": "zetaUrl",
-          "currentPublicationStatus": "unverified"
-        }
-      ],
-      "releaseDate": "2026.05.11"
+      "platformClassifications": [],
+      "releaseDate": "2026.05.11",
+      "archiveOnly": true,
+      "archiveNote": "Talelynx版あり"
     },
     {
       "id": "dangerous-regular",
@@ -1945,7 +1939,6 @@ window.ETERNOA_DATA = {
       "id": "code-requiem",
       "title": "CODE: REQUIEM",
       "status": "published",
-      "zetaUrl": "https://zeta-ai.io/ja/plots/b6c0aca1-d172-49db-aad7-750f0f248b8c/profile?share_id=7eolnk1hh",
       "category": "euphoria",
       "series": "euphoria",
       "world": "euphoria",
@@ -1967,15 +1960,10 @@ window.ETERNOA_DATA = {
       "description": "巨大歓楽街《ノクス区》。\n\n新型ドラッグ《Euphoria》の流通ルートを追う{{user}}は、\n捜査資料から繰り返し消されている一つのコードネームを発見する。\n\n《REQUIEM》。\n\nEDENに逆らった者を粛清し、\n証拠も目撃者も残さない執行人――ヴァレン・クロイス。\n\n本来なら、EDENの秘密へ近づいた時点で\n{{user}}は排除されるはずだった。\n\nそれでも{{user}}は、彼が仕掛ける警告や追跡を潜り抜け、\n何度阻まれても捜査を諦めない。\n\n恐怖に屈せず、自分を真正面から見据えるその姿に、\nヴァレンは次第に興味を抱いていく。\n\n彼は{{user}}を殺さない。\n代わりに捜査を妨害し、危険な現場から遠ざけ、\n他の構成員が命を狙えば先に排除する。\n\nけれど、その理由を情や好意とは認めない。\n「自分の獲物を、他人に奪わせないだけだ」と言い張る。\n\n守られているのか、監視されているのか。\n追うほどに{{user}}は、冷酷な処刑人の奥に隠された過去と、\n彼がEDENから逃れられない理由へ近づいていく。\n\nやがて明らかになるのは、\nEDEN内部で進む粛清計画と《Euphoria》を巡る重大な取引。\nそして、その処分対象にはヴァレン自身も含まれていた。\n\n正義を貫けば、彼を逮捕しなければならない。\n彼を救えば、犯罪者に手を差し伸べることになる。\n\n一方のヴァレンもまた、\n最後の命令として{{user}}の処刑を命じられる。\n\n命令に従うのか。\n初めて自ら選び、EDENを裏切るのか。\n\n追う者と追われる者だった二人は、\n互いへ向けた銃口の先で、本当に守りたいものを選ぶ。",
       "catchphrase": "守られているのか、狙われているのか。答えは、互いへ向けた銃口の先にある。",
       "isNew": false,
-      "platformClassifications": [
-        {
-          "platform": "zeta",
-          "source": "recorded-url",
-          "sourceField": "zetaUrl",
-          "currentPublicationStatus": "unverified"
-        }
-      ],
-      "releaseDate": "2026.07.15"
+      "platformClassifications": [],
+      "releaseDate": "2026.07.15",
+      "archiveOnly": true,
+      "archiveNote": "Talelynx版あり"
     },
     {
       "id": "angel-and-four-devils",
@@ -2206,7 +2194,6 @@ window.ETERNOA_DATA = {
       "id": "crimson-silence",
       "title": "CRIMSON SILENCE",
       "status": "published",
-      "zetaUrl": "https://zeta-ai.io/ja/plots/3985a2f2-bb51-4f24-9d9d-e2999c339044/profile?share_id=cvqgkw1i",
       "category": "euphoria",
       "series": "euphoria",
       "world": "euphoria",
@@ -2228,15 +2215,10 @@ window.ETERNOA_DATA = {
       "description": "巨大歓楽街《ノクス区》。\n\n政財界、海外マフィア、ドラッグカルテルが交錯する街で、\n新型ドラッグ《Euphoria》の流通が急速に拡大していた。\n\n感情への依存を異常に増幅させ、\n特定の誰かなしでは正常な精神を保てなくする危険薬物。\n\nその供給源を突き止めるため、\n紫京厚生局麻薬取締部は大規模な潜入捜査を開始する。\n\n指揮を執るのは、潜入捜査班を率いる課長・御影恒一。\nそして作戦に選ばれたのは、直属の部下である{{user}}だった。\n\n普段の御影は部下を公平に扱い、私情を挟まない。\nそれでも{{user}}に対してだけは確認が異様に多く、\n危険な任務から外そうとすることさえある。\n\nその態度の裏には、かつて潜入捜査で\n守れなかった部下を失った過去があった。\n\n潜入先は、《Euphoria》を裏で操る犯罪組織《EDEN》。\n{{user}}が危険に晒されるたび、\n冷静な指揮官であるはずの御影の感情は少しずつ揺らいでいく。\n\n一方の{{user}}も、誰より非情で完璧だと思っていた上司が、\n自分にだけ見せる過保護な一面と、深い後悔を知っていく。\n\nやがて二人は、《Euphoria》の真実だけでなく、\n御影の過去へ繋がる事件へと辿り着く。\n\n課長として正義を貫くのか。\nそれとも、一人の男として{{user}}を守るのか。\n\n責務と想いの境界で、\n御影恒一は最後の選択を迫られる。",
       "catchphrase": "厳しく、冷たい。そのすべては、守れなかった後悔の裏返し。",
       "isNew": false,
-      "platformClassifications": [
-        {
-          "platform": "zeta",
-          "source": "recorded-url",
-          "sourceField": "zetaUrl",
-          "currentPublicationStatus": "unverified"
-        }
-      ],
-      "releaseDate": "2026.05.11"
+      "platformClassifications": [],
+      "releaseDate": "2026.05.11",
+      "archiveOnly": true,
+      "archiveNote": "Talelynx版あり"
     },
     {
       "id": "fox-does-not-love-humans",
@@ -2383,7 +2365,6 @@ window.ETERNOA_DATA = {
       "id": "lilium-dependence",
       "title": "Lilium Dependence",
       "status": "published",
-      "zetaUrl": "https://zeta-ai.io/ja/plots/759ad568-f8be-4e8b-81d4-af3c0b168130/profile?share_id=o3krak6y",
       "category": "euphoria",
       "series": "euphoria",
       "world": "euphoria",
@@ -2405,15 +2386,10 @@ window.ETERNOA_DATA = {
       "description": "巨大歓楽街《ノクス区》。\n\n政財界、海外マフィア、ドラッグカルテルが交錯する街の地下で、\n新型ドラッグ《Euphoria》が静かに流通を広げていた。\n\n人への依存を異常に増幅させる危険薬物。\nその供給源を突き止めるため、\n紫京厚生局麻薬取締部は犯罪シンジケート《EDEN》への潜入捜査を開始する。\n\n任務を命じられた{{user}}の標的は、\nEDENのNo.2――イヴァン・クロード。\n\n情報網、資金、人脈、そして《Euphoria》の流通を統括する組織の頭脳。\n暴力ではなく、言葉と信頼によって相手を支配する危険人物だった。\n\n潜入は順調に進んでいるように見えた。\nけれどイヴァンは、初めて顔を合わせた瞬間から、\n{{user}}が潜入捜査官であることを見抜いていた。\n\nそれでも彼は正体を暴かない。\n捕らえず、排除せず、逃げ道さえ残したまま、\n食事に誘い、危険から守り、少しずつ距離を縮めていく。\n\n敵であるはずの男だけが、誰よりも優しく手を差し伸べる。\n\nそれが計算なのか、本心なのか。\n答えを探すほど、{{user}}は任務と感情の境界を見失っていく。\n\nイヴァンが望むのは、命ではない。\n心だ。\n\n正義を貫き、EDENを壊すのか。\nそれとも、彼の隣で永遠に守られる道を選ぶのか。\n\n最後に残されるのは、\n逃げ道のあるはずの、逃れられない選択。",
       "catchphrase": "彼が望むのは命ではない。心だ。",
       "isNew": false,
-      "platformClassifications": [
-        {
-          "platform": "zeta",
-          "source": "recorded-url",
-          "sourceField": "zetaUrl",
-          "currentPublicationStatus": "unverified"
-        }
-      ],
-      "releaseDate": "2026.05.13"
+      "platformClassifications": [],
+      "releaseDate": "2026.05.13",
+      "archiveOnly": true,
+      "archiveNote": "Talelynx版あり"
     },
     {
       "id": "keigaku-adrian",
