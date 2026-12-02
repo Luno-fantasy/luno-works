@@ -1,5 +1,17 @@
 window.ETERNOA_NEWS = [
   {
+    "id": "release-severin-20261202",
+    "publishedAt": "2026-12-02",
+    "category": "RELEASE",
+    "title": "『選ばれなかったので、今度は私が選びます』公開",
+    "body": "婚約を破棄された令嬢と、嫉妬も過保護も止まらない小公爵セヴェリン。二人の物語をZETAで公開しました。",
+    "status": "published",
+    "relatedWorkIds": [
+      "severin-granat-my-choice"
+    ],
+    "externalUrl": null
+  },
+  {
     "id": "release-cedric-20261129",
     "publishedAt": "2026-11-29",
     "category": "RELEASE",

@@ -3,7 +3,7 @@ window.ETERNOA_DATA = {
   "site": {
     "name": "Bucaneve Archive",
     "language": "ja",
-    "publishedCount": 77,
+    "publishedCount": 78,
     "draftCount": 0,
     "catalogueVersion": "1.2"
   },
@@ -143,6 +143,39 @@ window.ETERNOA_DATA = {
     }
   ],
   "works": [
+    {
+      "id": "severin-granat-my-choice",
+      "title": "選ばれなかったので、今度は私が選びます",
+      "status": "published",
+      "zetaUrl": "https://zeta-ai.io/ja/plots/388f4f82-b3d7-44fe-aa23-5be636d745bd/profile?share_id=mr12mxde",
+      "category": "fantasy",
+      "series": null,
+      "world": null,
+      "position": "standalone",
+      "mainCharacter": "セヴェリン・グラナート",
+      "relation": [],
+      "cover": "images/covers/severin-granat-my-choice.webp",
+      "coverStatus": "ready",
+      "isNew": true,
+      "releaseDate": "2026.12.02",
+      "tags": [
+        "ファンタジー",
+        "小公爵",
+        "婚約破棄",
+        "溺愛",
+        "嫉妬"
+      ],
+      "catchphrase": "「弱いお前を見せていいのは、俺の前だけだ」",
+      "description": "愛が重すぎる小公爵に、拾われました。\n婚約者に捨てられた私を待っていたのは、\n嫉妬も過保護も止まらない、溺愛の暴走。",
+      "platformClassifications": [
+        {
+          "platform": "zeta",
+          "source": "user-provided",
+          "sourceField": "zetaUrl",
+          "currentPublicationStatus": "published"
+        }
+      ]
+    },
     {
       "id": "cedric-crown-prince-broken-engagement",
       "title": "婚約破棄されたので王太子を置いていきます",
