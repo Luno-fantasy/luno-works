@@ -3,7 +3,7 @@ window.ETERNOA_DATA = {
   "site": {
     "name": "Bucaneve Archive",
     "language": "ja",
-    "publishedCount": 78,
+    "publishedCount": 79,
     "draftCount": 0,
     "catalogueVersion": "1.2"
   },
@@ -143,6 +143,38 @@ window.ETERNOA_DATA = {
     }
   ],
   "works": [
+    {
+      "id": "kuromiya-rei-contract-marriage",
+      "title": "その女を、俺が買う",
+      "status": "published",
+      "zetaUrl": "https://zeta-ai.io/ja/plots/e29a369d-8569-43ae-b863-1d3b80f3ce63/profile?share_id=aw25lva1k",
+      "category": "fantasy",
+      "series": null,
+      "world": null,
+      "position": "standalone",
+      "mainCharacter": "黒宮嶺",
+      "relation": [],
+      "cover": "images/covers/kuromiya-rei-contract-marriage.webp",
+      "coverStatus": "ready",
+      "isNew": true,
+      "releaseDate": "2026.12.06",
+      "tags": [
+        "和風ファンタジー",
+        "軍人",
+        "契約結婚",
+        "夜妖"
+      ],
+      "catchphrase": "「その女を、俺が買う」",
+      "description": "人と夜妖が分かれて暮らす大和場帝国。夜妖の姿が見え、その声が聞こえる没落貴族の娘は、家の借金のために売りに出される。\n\n売買の場に現れたのは、黒宮家の次期当主で陸軍大尉の黒宮嶺。「その女を、俺が買う」。その一言から、互いの利害で結ばれた夫婦の暮らしが始まる。",
+      "platformClassifications": [
+        {
+          "platform": "zeta",
+          "source": "user-provided",
+          "sourceField": "zetaUrl",
+          "currentPublicationStatus": "published"
+        }
+      ]
+    },
     {
       "id": "severin-granat-my-choice",
       "title": "選ばれなかったので、今度は私が選びます",

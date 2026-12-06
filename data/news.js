@@ -1,5 +1,17 @@
 window.ETERNOA_NEWS = [
   {
+    "id": "release-kuromiya-rei-20261206",
+    "publishedAt": "2026-12-06",
+    "category": "RELEASE",
+    "title": "『その女を、俺が買う』公開",
+    "body": "夜妖の姿が見え、その声が聞こえる没落貴族の娘と、陸軍大尉・黒宮嶺。売買の場から始まる契約結婚の物語をZETAで公開しました。",
+    "status": "published",
+    "relatedWorkIds": [
+      "kuromiya-rei-contract-marriage"
+    ],
+    "externalUrl": null
+  },
+  {
     "id": "release-severin-20261202",
     "publishedAt": "2026-12-02",
     "category": "RELEASE",
