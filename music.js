@@ -3,9 +3,11 @@
   const cover = (work, loading = 'lazy') =>
     `<img src="${work.cover}" alt="" loading="${loading}" decoding="async">`;
 
-  const albums = document.getElementById('musicAlbums');
-  if (albums) {
-    albums.innerHTML = music.filter(work => work.kind === 'album').map(work =>
+  for (const [id, kind] of [['musicSingles', 'single'], ['musicAlbums', 'album']]) {
+    const grid = document.getElementById(id);
+    if (!grid) continue;
+
+    grid.innerHTML = music.filter(work => work.kind === kind).map(work =>
       `<a class="music-album" href="${work.url}" target="_blank" rel="noopener noreferrer">
         ${cover(work)}
         <strong>${work.title}</strong>
@@ -26,9 +28,9 @@
   }
 
   const feature = document.getElementById('featuredMusic');
-  const selected = music.find(work => work.id === 'twelve-shades');
+  const selected = music.find(work => work.id === 'velvet-christmas');
   if (feature && selected) {
-    feature.innerHTML = `<a class="music-feature" href="music.html">
+    feature.innerHTML = `<a class="music-feature" href="music.html#musicSingles">
       ${cover(selected)}
       <span><strong>${selected.title}</strong><em>EXPLORE MUSIC →</em></span>
     </a>`;
