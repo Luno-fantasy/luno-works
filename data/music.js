@@ -1,7 +1,7 @@
 window.ETERNOA_MUSIC=[
   {
     "title": "Velvet Christmas",
-    "kind": "single",
+    "kind": "playlist",
     "id": "velvet-christmas",
     "cover": "images/music/velvet-christmas.webp",
     "url": "https://suno.com/s/GYXSyAG9nQIgTDJV"
