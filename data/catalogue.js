@@ -3,7 +3,7 @@ window.ETERNOA_DATA = {
   "site": {
     "name": "Bucaneve Archive",
     "language": "ja",
-    "publishedCount": 78,
+    "publishedCount": 79,
     "draftCount": 0,
     "catalogueVersion": "1.2"
   },
@@ -143,6 +143,37 @@ window.ETERNOA_DATA = {
     }
   ],
   "works": [
+    {
+      "id": "lumivetro",
+      "title": "恋人の香水が、もう一つの恋を呼んだ。",
+      "status": "published",
+      "zetaUrl": "https://zeta-ai.io/ja/plots/92f27799-4593-4923-88bf-eabe9a0c9ca9/profile?share_id=eee9bbjc",
+      "category": "fantasy",
+      "series": null,
+      "world": null,
+      "position": "standalone",
+      "mainCharacter": "フィリエル／リュシエン",
+      "relation": [],
+      "cover": "images/covers/lumivetro.jpeg",
+      "coverStatus": "ready",
+      "isNew": true,
+      "releaseDate": "2026.12.18",
+      "tags": [
+        "ファンタジー",
+        "香水",
+        "夢"
+      ],
+      "catchphrase": "ひとつの香りが、もう一つの恋を呼ぶ。",
+      "description": "恋人の香水をきっかけに、もう一つの恋が動き出す。フィリエルとリュシエン、二人をめぐるファンタジー。",
+      "platformClassifications": [
+        {
+          "platform": "zeta",
+          "source": "user-provided",
+          "sourceField": "zetaUrl",
+          "currentPublicationStatus": "published"
+        }
+      ]
+    },
     {
       "id": "severin-granat-my-choice",
       "title": "選ばれなかったので、今度は私が選びます",

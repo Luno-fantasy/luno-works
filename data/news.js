@@ -1,5 +1,17 @@
 window.ETERNOA_NEWS = [
   {
+    "id": "release-lumivetro-20261218",
+    "publishedAt": "2026-12-18",
+    "category": "RELEASE",
+    "title": "『恋人の香水が、もう一つの恋を呼んだ。』ZETA版公開",
+    "body": "フィリエルとリュシエンをめぐる、香水から始まる恋の物語。ZETA版を公開しました。",
+    "status": "published",
+    "relatedWorkIds": [
+      "lumivetro"
+    ],
+    "externalUrl": null
+  },
+  {
     "id": "release-severin-20261202",
     "publishedAt": "2026-12-02",
     "category": "RELEASE",
