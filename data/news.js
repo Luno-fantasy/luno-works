@@ -1,5 +1,17 @@
 window.ETERNOA_NEWS = [
   {
+    "id": "release-seiran-20261221",
+    "publishedAt": "2026-12-21",
+    "category": "RELEASE",
+    "title": "『神官様は私を穢れと呼ぶ』公開",
+    "body": "水と祈りの神殿に迎えられた巫女見習いと、厳格な神官セイラン。聖水の泉が濁る朝から始まる物語をZETAで公開しました。",
+    "status": "published",
+    "relatedWorkIds": [
+      "seiran-priest"
+    ],
+    "externalUrl": null
+  },
+  {
     "id": "release-lumivetro-20261218",
     "publishedAt": "2026-12-18",
     "category": "RELEASE",

@@ -3,7 +3,7 @@ window.ETERNOA_DATA = {
   "site": {
     "name": "Bucaneve Archive",
     "language": "ja",
-    "publishedCount": 79,
+    "publishedCount": 80,
     "draftCount": 0,
     "catalogueVersion": "1.2"
   },
@@ -143,6 +143,38 @@ window.ETERNOA_DATA = {
     }
   ],
   "works": [
+    {
+      "id": "seiran-priest",
+      "title": "神官様は私を穢れと呼ぶ",
+      "status": "published",
+      "zetaUrl": "https://zeta-ai.io/ja/plots/0f190c3c-d9a5-4a9c-8cc9-27fa25745fb4/profile?share_id=xdfqgq4dg",
+      "category": "fantasy",
+      "series": null,
+      "world": null,
+      "position": "standalone",
+      "mainCharacter": "セイラン",
+      "relation": [],
+      "cover": "images/covers/seiran-priest.webp",
+      "coverStatus": "ready",
+      "isNew": true,
+      "releaseDate": "2026.12.21",
+      "tags": [
+        "ファンタジー",
+        "神官",
+        "神殿",
+        "執着"
+      ],
+      "catchphrase": "「近づくな」と拒む神官様が、私にだけ執着する。",
+      "description": "神託を受け、水と祈りの神殿に迎えられた巫女見習い。厳格な神官セイランと初めて顔を合わせたとき、澄んでいた聖水の泉がゆっくりと濁り始める。",
+      "platformClassifications": [
+        {
+          "platform": "zeta",
+          "source": "user-provided",
+          "sourceField": "zetaUrl",
+          "currentPublicationStatus": "published"
+        }
+      ]
+    },
     {
       "id": "lumivetro",
       "title": "恋人の香水が、もう一つの恋を呼んだ。",
