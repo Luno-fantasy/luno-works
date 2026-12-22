@@ -44,3 +44,50 @@
  .eternoa-series .series-world-facts span,.eternoa-series .velvet-facts span{font-size:10px}
  .eternoa-series .series-world-facts b,.eternoa-series .velvet-facts b{font-size:14px}
 }
+
+.euphoria-talelynx-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+.euphoria-talelynx-card {
+  display: grid;
+  grid-template-columns: clamp(88px, 12vw, 136px) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(12px, 2vw, 24px);
+  padding: clamp(12px, 2vw, 20px);
+  border: 1px solid var(--study-line);
+  background: rgba(183, 168, 208, .05);
+  color: var(--ivory);
+  text-decoration: none;
+}
+.euphoria-talelynx-card:hover,
+.euphoria-talelynx-card:focus-visible {
+  border-color: var(--study-accent);
+}
+.euphoria-talelynx-card:focus-visible {
+  outline: 2px solid var(--study-accent);
+  outline-offset: 3px;
+}
+.euphoria-talelynx-card img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: contain;
+  display: block;
+}
+.euphoria-talelynx-card h3 {
+  margin: 4px 0 10px;
+  font: 500 clamp(15px, 2vw, 21px)/1.55 var(--jp);
+}
+.euphoria-talelynx-label,
+.euphoria-talelynx-link {
+  margin: 0;
+  color: var(--study-accent);
+  font-size: 12px;
+}
+@media (max-width: 760px) {
+  .euphoria-talelynx-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
