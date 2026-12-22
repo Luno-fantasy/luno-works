@@ -172,8 +172,15 @@ window.ETERNOA_DATA = {
           "source": "user-provided",
           "sourceField": "zetaUrl",
           "currentPublicationStatus": "published"
+        },
+        {
+          "platform": "chacha",
+          "source": "user-provided",
+          "sourceField": "chachaUrl",
+          "currentPublicationStatus": "published"
         }
-      ]
+      ],
+      "chachaUrl": "https://chacha-ai.io/ja/characters/fe41ed6c-ca7e-4838-a1cc-4cb552313d2b?s=0cPEa4tq5h"
     },
     {
       "id": "lumivetro",
