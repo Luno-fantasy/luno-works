@@ -1492,7 +1492,7 @@ window.ETERNOA_DATA = {
     },
     {
       "id": "crow-marriage",
-      "title": "鴉との婚姻",
+      "title": "鴉の婚姻",
       "status": "published",
       "category": "fantasy",
       "series": "touhouyoukai",
@@ -1502,7 +1502,7 @@ window.ETERNOA_DATA = {
       "relation": [
         "異種族間の均衡を守るための政略結婚"
       ],
-      "cover": "images/covers/crow-marriage.jpeg",
+      "cover": "images/covers/crow-marriage.webp",
       "coverStatus": "ready",
       "tags": [
         "東方妖界",
