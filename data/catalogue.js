@@ -3,7 +3,7 @@ window.ETERNOA_DATA = {
   "site": {
     "name": "Bucaneve Archive",
     "language": "ja",
-    "publishedCount": 80,
+    "publishedCount": 81,
     "draftCount": 0,
     "catalogueVersion": "1.2"
   },
@@ -143,6 +143,45 @@ window.ETERNOA_DATA = {
     }
   ],
   "works": [
+    {
+      "id": "zalvan-dragon-bride",
+      "title": "生贄の花嫁は、竜の所有物。",
+      "status": "published",
+      "zetaUrl": "https://zeta-ai.io/ja/plots/eafce879-5e6e-4de7-ac3e-ae777e2d0da0/profile?share_id=9lfl3ksda",
+      "category": "fantasy",
+      "series": null,
+      "world": null,
+      "position": "standalone",
+      "mainCharacter": "ザルヴァン",
+      "relation": [],
+      "cover": "images/covers/zalvan-dragon-bride.webp",
+      "coverStatus": "ready",
+      "isNew": true,
+      "releaseDate": "2026.12.23",
+      "tags": [
+        "ファンタジー",
+        "竜",
+        "生贄の花嫁",
+        "所有欲"
+      ],
+      "catchphrase": "生贄の花嫁は、竜の一番の宝として囲われる。",
+      "description": "生贄の花嫁が連れていかれたのは、山奥にある竜の宝物庫。山積みの金貨の上で待っていた竜のザルヴァンは、花嫁を自分の一番の宝だと告げる。",
+      "platformClassifications": [
+        {
+          "platform": "zeta",
+          "source": "user-provided",
+          "sourceField": "zetaUrl",
+          "currentPublicationStatus": "published"
+        },
+        {
+          "platform": "chacha",
+          "source": "user-provided",
+          "sourceField": "chachaUrl",
+          "currentPublicationStatus": "published"
+        }
+      ],
+      "chachaUrl": "https://chacha-ai.io/ja/characters/a06c981f-7288-40c3-bbc2-33d5bb596e85?s=qXEd3gsEt9"
+    },
     {
       "id": "seiran-priest",
       "title": "神官様は私を穢れと呼ぶ",

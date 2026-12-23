@@ -1,5 +1,17 @@
 window.ETERNOA_NEWS = [
   {
+    "id": "release-zalvan-20261223",
+    "publishedAt": "2026-12-23",
+    "category": "RELEASE",
+    "title": "『生贄の花嫁は、竜の所有物。』公開",
+    "body": "山奥の宝物庫で出会う、生贄の花嫁と竜のザルヴァン。ZETAとチャチャでお楽しみいただけます。",
+    "status": "published",
+    "relatedWorkIds": [
+      "zalvan-dragon-bride"
+    ],
+    "externalUrl": null
+  },
+  {
     "id": "release-seiran-20261221",
     "publishedAt": "2026-12-21",
     "category": "RELEASE",
