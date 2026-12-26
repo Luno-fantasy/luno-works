@@ -2361,7 +2361,7 @@ window.ETERNOA_DATA = {
     },
     {
       "id": "star-lamp-in-abyss",
-      "title": "深淵に沈む星灯",
+      "title": "怪物は君だけを殺せない",
       "status": "published",
       "category": "fantasy",
       "series": null,
@@ -2369,22 +2369,22 @@ window.ETERNOA_DATA = {
       "position": "standalone",
       "mainCharacter": null,
       "relation": [],
-      "cover": "images/covers/star-lamp-in-abyss.jpeg",
+      "cover": "images/covers/star-lamp-in-abyss.webp",
       "coverStatus": "ready",
       "tags": [],
-      "description": "深淵に沈む星灯\n\n「どうせ最後は、俺を殺すんだろ」\n\n白鯨機関の監視対象となった深海種・ネレウス。\n\n彼を調査するため派遣された{{user}}は、誰も信じず、触れられることさえ拒む彼と向き合うことになる。\n\n人間を拒み、心を閉ざした怪物。\n\nけれど、ネレウスは{{user}}だけを、どうしても遠ざけきれない。\n\n近づけば傷つく。\n信じれば、いつか失う。\n\nそれでも、差し伸べられた手を拒み続けることはできなかった。\n\n怖いのは、殺されることじゃない。\n――また、大切な誰かを失うこと。\n\n深い海の底で、誰にも届かなかった想いが、静かに揺れ始める。",
+      "description": "「どうせ最後は、俺を殺すんだろ」\n白鯨機関の監視対象となった深海種・ネレウスと、彼の区画担当となった{{user}}。\n誰も信じず、触れられることさえ拒む怪物は、それでも{{user}}だけを遠ざけきれない。\n怖いのは殺されることじゃない。\n――また、大切な誰かを失うこと。",
       "isNew": false,
-      "zetaUrl": "https://chacha-ai.io/ja/characters/48bbdd10-2001-4733-a9b0-f96232664695",
-      "chachaUrl": null,
+      "zetaUrl": null,
+      "chachaUrl": "https://chacha-ai.io/ja/characters/2cb8b94a-8d7b-4c27-9661-919e3ad604b6?s=0UCtXBM0u0",
       "url": null,
       "link": null,
       "zeta": null,
       "platformClassifications": [
         {
           "platform": "chacha",
-          "source": "recorded-url",
-          "sourceField": "zetaUrl",
-          "currentPublicationStatus": "unverified"
+          "source": "user-provided",
+          "sourceField": "chachaUrl",
+          "currentPublicationStatus": "published"
         }
       ],
       "releaseDate": "2026.08.25"
