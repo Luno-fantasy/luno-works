@@ -1207,14 +1207,14 @@ window.ETERNOA_DATA = {
       "id": "rookie-dont-fall-for-me",
       "title": "新人ちゃん、俺に惚れないでね",
       "status": "published",
-      "chachaUrl": "https://chacha-ai.io/ja/characters/003820bc-af9f-44de-aa66-28c109acc4c2?s=QE6tFxR6Gk",
+      "chachaUrl": "https://chacha-ai.io/ja/characters/61e33204-b37b-4e6c-bfe3-4cc660b97d40?s=2u1BwuzmtI",
       "category": "fantasy",
       "series": null,
       "world": "astrain-kingdom",
       "position": "standalone",
       "mainCharacter": "リュカ",
       "relation": [],
-      "cover": "images/covers/shinjinchan-ore-ni-horenaidene.jpeg",
+      "cover": "images/covers/shinjinchan-ore-ni-horenaidene.webp",
       "coverStatus": "ready",
       "isNew": false,
       "releaseDate": "2026.08.28",
@@ -1230,9 +1230,9 @@ window.ETERNOA_DATA = {
       "platformClassifications": [
         {
           "platform": "chacha",
-          "source": "recorded-url",
+          "source": "user-provided",
           "sourceField": "chachaUrl",
-          "currentPublicationStatus": "unverified"
+          "currentPublicationStatus": "published"
         }
       ]
     },
