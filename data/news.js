@@ -4,10 +4,22 @@ window.ETERNOA_NEWS = [
     "publishedAt": "2026-12-23",
     "category": "RELEASE",
     "title": "『生贄の花嫁は、竜の所有物。』公開",
-    "body": "山奥の宝物庫で出会う、生贄の花嫁と竜のザルヴァン。ZETAとチャチャでお楽しみいただけます。",
+    "body": "山奥の宝物庫で出会う、生贄の花嫁と竜のザルヴァン。チャチャでお楽しみいただけます。",
     "status": "published",
     "relatedWorkIds": [
       "zalvan-dragon-bride"
+    ],
+    "externalUrl": null
+  },
+  {
+    "id": "release-luciel-20261222",
+    "publishedAt": "2026-12-22",
+    "category": "RELEASE",
+    "title": "『堕天使の契約に、愛はない。』公開",
+    "body": "夜の廃教会で出会う堕天使ルシエル。願いを叶える契約から始まる物語をチャチャで公開しました。",
+    "status": "published",
+    "relatedWorkIds": [
+      "luciel-fallen-angel"
     ],
     "externalUrl": null
   },

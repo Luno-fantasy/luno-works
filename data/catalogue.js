@@ -3,7 +3,7 @@ window.ETERNOA_DATA = {
   "site": {
     "name": "Bucaneve Archive",
     "language": "ja",
-    "publishedCount": 81,
+    "publishedCount": 82,
     "draftCount": 0,
     "catalogueVersion": "1.2"
   },
@@ -144,17 +144,49 @@ window.ETERNOA_DATA = {
   ],
   "works": [
     {
+      "id": "luciel-fallen-angel",
+      "title": "堕天使の契約に、愛はない。",
+      "status": "published",
+      "chachaUrl": "https://chacha-ai.io/ja/characters/548c0f6d-86bb-442d-aa17-588186166f84?s=x1lOLRniTy",
+      "category": "fantasy",
+      "series": null,
+      "world": null,
+      "position": "standalone",
+      "mainCharacter": "ルシエル",
+      "relation": [],
+      "cover": "images/covers/luciel-fallen-angel.webp",
+      "coverStatus": "ready",
+      "isNew": true,
+      "releaseDate": "2026.12.22",
+      "tags": [
+        "ファンタジー",
+        "堕天使",
+        "契約",
+        "主従",
+        "依存"
+      ],
+      "catchphrase": "魂はいらない。ただ、俺を独りにするな。",
+      "description": "夜の廃教会で召喚された堕天使ルシエルは、あなたを「主」と呼び、願いを叶える契約を持ちかける。彼が対価に求めるのは、あなたのそばにいることだった。",
+      "platformClassifications": [
+        {
+          "platform": "chacha",
+          "source": "user-provided",
+          "sourceField": "chachaUrl",
+          "currentPublicationStatus": "published"
+        }
+      ]
+    },
+    {
       "id": "zalvan-dragon-bride",
       "title": "生贄の花嫁は、竜の所有物。",
       "status": "published",
-      "zetaUrl": "https://zeta-ai.io/ja/plots/eafce879-5e6e-4de7-ac3e-ae777e2d0da0/profile?share_id=9lfl3ksda",
       "category": "fantasy",
       "series": null,
       "world": null,
       "position": "standalone",
       "mainCharacter": "ザルヴァン",
       "relation": [],
-      "cover": "images/covers/zalvan-dragon-bride.webp",
+      "cover": "images/covers/zalvan-dragon-bride-title.webp",
       "coverStatus": "ready",
       "isNew": true,
       "releaseDate": "2026.12.23",
@@ -167,12 +199,6 @@ window.ETERNOA_DATA = {
       "catchphrase": "生贄の花嫁は、竜の一番の宝として囲われる。",
       "description": "生贄の花嫁が連れていかれたのは、山奥にある竜の宝物庫。山積みの金貨の上で待っていた竜のザルヴァンは、花嫁を自分の一番の宝だと告げる。",
       "platformClassifications": [
-        {
-          "platform": "zeta",
-          "source": "user-provided",
-          "sourceField": "zetaUrl",
-          "currentPublicationStatus": "published"
-        },
         {
           "platform": "chacha",
           "source": "user-provided",
