@@ -186,7 +186,6 @@ window.ETERNOA_DATA = {
       "id": "seiran-priest",
       "title": "神官様は私を穢れと呼ぶ",
       "status": "published",
-      "zetaUrl": "https://zeta-ai.io/ja/plots/a0f3652f-3b32-4174-af59-6b544bfe6ae0/profile?share_id=ieaw3gttj",
       "category": "fantasy",
       "series": null,
       "world": null,
@@ -206,12 +205,6 @@ window.ETERNOA_DATA = {
       "catchphrase": "「近づくな」と拒む神官様が、私にだけ執着する。",
       "description": "神託を受け、水と祈りの神殿に迎えられた巫女見習い。厳格な神官セイランと初めて顔を合わせたとき、澄んでいた聖水の泉がゆっくりと濁り始める。",
       "platformClassifications": [
-        {
-          "platform": "zeta",
-          "source": "user-provided",
-          "sourceField": "zetaUrl",
-          "currentPublicationStatus": "published"
-        },
         {
           "platform": "chacha",
           "source": "user-provided",
