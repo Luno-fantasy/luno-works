@@ -1217,7 +1217,7 @@ window.ETERNOA_DATA = {
       "cover": "images/covers/shinjinchan-ore-ni-horenaidene.webp",
       "coverStatus": "ready",
       "isNew": false,
-      "releaseDate": "2026.08.28",
+      "releaseDate": "2026.12.26",
       "tags": [
         "アストレイン王国",
         "監獄",
@@ -2387,7 +2387,7 @@ window.ETERNOA_DATA = {
           "currentPublicationStatus": "published"
         }
       ],
-      "releaseDate": "2026.08.25"
+      "releaseDate": "2026.12.27"
     },
     {
       "id": "frontier-count-mate",
