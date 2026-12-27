@@ -2057,10 +2057,16 @@ window.ETERNOA_DATA = {
       "description": "巨大歓楽街《ノクス区》。\n\n新型ドラッグ《Euphoria》の流通ルートを追う{{user}}は、\n捜査資料から繰り返し消されている一つのコードネームを発見する。\n\n《REQUIEM》。\n\nEDENに逆らった者を粛清し、\n証拠も目撃者も残さない執行人――ヴァレン・クロイス。\n\n本来なら、EDENの秘密へ近づいた時点で\n{{user}}は排除されるはずだった。\n\nそれでも{{user}}は、彼が仕掛ける警告や追跡を潜り抜け、\n何度阻まれても捜査を諦めない。\n\n恐怖に屈せず、自分を真正面から見据えるその姿に、\nヴァレンは次第に興味を抱いていく。\n\n彼は{{user}}を殺さない。\n代わりに捜査を妨害し、危険な現場から遠ざけ、\n他の構成員が命を狙えば先に排除する。\n\nけれど、その理由を情や好意とは認めない。\n「自分の獲物を、他人に奪わせないだけだ」と言い張る。\n\n守られているのか、監視されているのか。\n追うほどに{{user}}は、冷酷な処刑人の奥に隠された過去と、\n彼がEDENから逃れられない理由へ近づいていく。\n\nやがて明らかになるのは、\nEDEN内部で進む粛清計画と《Euphoria》を巡る重大な取引。\nそして、その処分対象にはヴァレン自身も含まれていた。\n\n正義を貫けば、彼を逮捕しなければならない。\n彼を救えば、犯罪者に手を差し伸べることになる。\n\n一方のヴァレンもまた、\n最後の命令として{{user}}の処刑を命じられる。\n\n命令に従うのか。\n初めて自ら選び、EDENを裏切るのか。\n\n追う者と追われる者だった二人は、\n互いへ向けた銃口の先で、本当に守りたいものを選ぶ。",
       "catchphrase": "守られているのか、狙われているのか。答えは、互いへ向けた銃口の先にある。",
       "isNew": false,
-      "platformClassifications": [],
+      "platformClassifications": [
+        {
+          "platform": "zeta",
+          "source": "user-provided",
+          "sourceField": "zetaUrl",
+          "currentPublicationStatus": "published"
+        }
+      ],
       "releaseDate": "2026.07.15",
-      "archiveOnly": true,
-      "archiveNote": "Talelynx版あり"
+      "zetaUrl": "https://zeta-ai.io/ja/plots/82d68f40-98af-4f5f-9a27-28d9d17270de/profile?share_id=1fv4wiw09"
     },
     {
       "id": "angel-and-four-devils",
