@@ -2698,7 +2698,7 @@ window.ETERNOA_DATA = {
       "position": "standalone",
       "mainCharacter": null,
       "relation": [],
-      "cover": "images/covers/black-dragon.jpeg",
+      "cover": "images/covers/black-dragon.webp",
       "coverStatus": "ready",
       "tags": [
         "黒龍",
