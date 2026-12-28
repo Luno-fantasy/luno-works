@@ -716,14 +716,14 @@ window.ETERNOA_DATA = {
       "id": "hiiragi-natsume-sonna-kao",
       "title": "そんな顔、するんだ。",
       "status": "published",
-      "chachaUrl": "https://chacha-ai.io/ja/characters/219cfb77-53dc-4780-8bfa-c652c73f6322?s=kGQ9DAafQl",
+      "chachaUrl": "https://chacha-ai.io/ja/characters/cc8d5c29-852b-45c9-8f43-397b87034ac0?s=F7MkGpFmz2",
       "category": "modern-romance",
       "series": null,
       "world": null,
       "position": "standalone",
       "mainCharacter": "柊木棗",
       "relation": [],
-      "cover": "images/covers/hiiragi-natsume-sonna-kao.jpeg",
+      "cover": "images/covers/hiiragi-natsume-sonna-kao.webp",
       "coverStatus": "ready",
       "isNew": false,
       "releaseDate": "2026.10.04",
@@ -741,9 +741,9 @@ window.ETERNOA_DATA = {
       "platformClassifications": [
         {
           "platform": "chacha",
-          "source": "recorded-url",
+          "source": "user-provided",
           "sourceField": "chachaUrl",
-          "currentPublicationStatus": "unverified"
+          "currentPublicationStatus": "published"
         }
       ]
     },
