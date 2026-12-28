@@ -714,7 +714,7 @@ window.ETERNOA_DATA = {
     },
     {
       "id": "hiiragi-natsume-sonna-kao",
-      "title": "そんな顔、するんだ。",
+      "title": "優しい男は、君にだけ意地悪。",
       "status": "published",
       "chachaUrl": "https://chacha-ai.io/ja/characters/cc8d5c29-852b-45c9-8f43-397b87034ac0?s=F7MkGpFmz2",
       "category": "modern-romance",
