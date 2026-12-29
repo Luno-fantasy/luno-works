@@ -242,28 +242,31 @@ window.ETERNOA_DATA = {
     },
     {
       "id": "severin-granat-my-choice",
-      "title": "選ばれなかったので、今度は私が選びます",
+      "title": "妹と元婚約者の前で、小公爵に求婚されました",
       "status": "published",
-      "zetaUrl": "https://zeta-ai.io/ja/plots/388f4f82-b3d7-44fe-aa23-5be636d745bd/profile?share_id=mr12mxde",
+      "zetaUrl": "https://zeta-ai.io/ja/plots/c4aa0197-4f84-41a7-b261-8ad65cbbe99f/profile?share_id=30kuqzsbw",
       "category": "fantasy",
       "series": null,
       "world": null,
       "position": "standalone",
       "mainCharacter": "セヴェリン・グラナート",
-      "relation": [],
-      "cover": "images/covers/severin-granat-my-choice.webp",
+      "relation": [
+        "アルノー（元婚約者）",
+        "リゼット（妹）"
+      ],
+      "cover": "images/covers/severin-granat-proposal.webp",
       "coverStatus": "ready",
       "isNew": true,
-      "releaseDate": "2026.12.02",
+      "releaseDate": "2026.12.29",
       "tags": [
         "ファンタジー",
         "小公爵",
         "婚約破棄",
-        "溺愛",
+        "求婚",
         "嫉妬"
       ],
-      "catchphrase": "「弱いお前を見せていいのは、俺の前だけだ」",
-      "description": "愛が重すぎる小公爵に、拾われました。\n婚約者に捨てられた私を待っていたのは、\n嫉妬も過保護も止まらない、溺愛の暴走。",
+      "catchphrase": "捨てられた私を、愛しすぎる小公爵が拾いに来た。",
+      "description": "二年待った婚約の末、アルノーが選んだのは妹のリゼットだった。婚約破棄の報せが届いたその日、公爵家の次期当主セヴェリン・グラナートが訪ねてくる。妹と元婚約者が見守る前で、彼が差し出したのは求婚だった。",
       "platformClassifications": [
         {
           "platform": "zeta",
