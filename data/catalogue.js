@@ -785,7 +785,6 @@ window.ETERNOA_DATA = {
       "id": "secret-menu-mido-kei",
       "title": "そこ動くな。迎えに行く。",
       "status": "published",
-      "chachaUrl": "https://chacha-ai.io/ja/characters/d44c3ef9-423b-47ea-be5e-fe16fafc389b?s=zrFe09LaOr",
       "category": "modern-romance",
       "series": "secret-menu",
       "world": "secret-menu",
@@ -809,20 +808,13 @@ window.ETERNOA_DATA = {
         "仕事から始まる恋"
       ],
       "description": "夜カフェ《MELLOW》には、\n普通のメニューには載っていない《SECRET MENU》がある。\n\n今夜、{{user}}の相談を引き受けたのは、\n無口で愛想のない男――御堂慧。\n\n甘い言葉も、気の利いた慰めも得意じゃない。\nそれでも、呼べば迎えに来る。\n怖い夜には隣を歩き、帰るまで黙ってそばにいる。\n\n最初は、それだけの“仕事”だった。\n\n頼る夜が増えるたび、\nその気遣いが{{user}}だけに向けられたものへ変わっていくまでは。",
-      "platformClassifications": [
-        {
-          "platform": "chacha",
-          "source": "recorded-url",
-          "sourceField": "chachaUrl",
-          "currentPublicationStatus": "unverified"
-        }
-      ]
+      "platformClassifications": [],
+      "archiveOnly": true
     },
     {
       "id": "secret-menu-iori",
       "title": "今夜、俺を注文して。",
       "status": "published",
-      "chachaUrl": "https://chacha-ai.io/ja/characters/ca53fb62-0863-4686-84eb-ea69229db57b?s=QlFtuUdUKC",
       "category": "modern-romance",
       "series": "secret-menu",
       "world": "secret-menu",
@@ -845,14 +837,8 @@ window.ETERNOA_DATA = {
         "仕事から始まる恋"
       ],
       "description": "夜カフェ《MELLOW》には、普通のメニューには載っていない《SECRET MENU》がある。\n\n今夜、{{user}}の相談を引き受けたのは、\n人懐っこくて距離の詰め方が上手い男――瀬名伊織。\n\n付き添いも、恋人役も、「そばにいて」も。\n笑って引き受ける彼にとって、全部ただの仕事だった。\n\n――{{user}}だけが、仕事では済まなくなるまでは。",
-      "platformClassifications": [
-        {
-          "platform": "chacha",
-          "source": "recorded-url",
-          "sourceField": "chachaUrl",
-          "currentPublicationStatus": "unverified"
-        }
-      ]
+      "platformClassifications": [],
+      "archiveOnly": true
     },
     {
       "id": "taisho-seiichiro",
