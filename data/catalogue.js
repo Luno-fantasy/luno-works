@@ -2775,7 +2775,7 @@ window.ETERNOA_DATA = {
         "凌雅",
         "千景"
       ],
-      "cover": "images/covers/summer-not-enough.jpeg",
+      "cover": "images/covers/summer-not-enough.webp",
       "coverStatus": "ready",
       "catchphrase": "置き去りにした夏が、再び動き始める。",
       "tags": [
