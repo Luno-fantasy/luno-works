@@ -2632,7 +2632,7 @@ window.ETERNOA_DATA = {
         "レオ・ヴァレンティ",
         "久世凛生"
       ],
-      "cover": "images/covers/same-podium.jpeg",
+      "cover": "images/covers/same-podium.webp",
       "coverStatus": "ready",
       "tags": [
         "現代",
