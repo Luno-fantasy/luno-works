@@ -1364,7 +1364,6 @@ window.ETERNOA_DATA = {
     },
     {
       "id": "dangerous-regular",
-      "chachaUrl": "https://chacha-ai.io/ja/characters/b20bbaf7-4a47-4454-8b72-555fa9b8514a?s=0nVjTvEdVF",
       "title": "近づくなと言った男が、毎晩会いに来る。",
       "status": "published",
       "zetaUrl": "https://zeta-ai.io/ja/plots/b202e18d-d7d0-455d-8d48-b4a07d251b62/profile?share_id=gtvbl38na",
