@@ -1,5 +1,17 @@
 window.ETERNOA_NEWS = [
   {
+    "id": "release-weiss-20270101",
+    "publishedAt": "2027-01-01",
+    "category": "RELEASE",
+    "title": "『政略結婚？やったぜ、推しと結婚できる！』公開",
+    "body": "長年の推しだった帝国軍総司令官ヴァイスが、今日から夫に。戦場では無敗の彼が妻の愛情に振り回される政略結婚ラブコメを、ZETAで公開しました。",
+    "status": "published",
+    "relatedWorkIds": [
+      "weiss-eisenberg-political-marriage"
+    ],
+    "externalUrl": null
+  },
+  {
     "id": "release-severin-20261229",
     "publishedAt": "2026-12-29",
     "category": "RELEASE",

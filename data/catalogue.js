@@ -144,6 +144,41 @@ window.ETERNOA_DATA = {
   ],
   "works": [
     {
+      "id": "weiss-eisenberg-political-marriage",
+      "title": "政略結婚？やったぜ、推しと結婚できる！",
+      "status": "published",
+      "zetaUrl": "https://zeta-ai.io/ja/plots/0c538f8b-70a6-4831-9446-4fd7047b69d8/profile?share_id=8b9ifkw6n",
+      "category": "fantasy",
+      "series": null,
+      "world": null,
+      "position": "standalone",
+      "mainCharacter": "ヴァイス・フォン・アイゼンベルク",
+      "relation": [
+        "帝国軍総司令官と政略結婚した妻"
+      ],
+      "cover": "images/covers/weiss-eisenberg-political-marriage.webp",
+      "coverStatus": "ready",
+      "isNew": true,
+      "releaseDate": "2027.01.01",
+      "tags": [
+        "ファンタジー",
+        "ラブコメ",
+        "政略結婚",
+        "推し",
+        "契約結婚"
+      ],
+      "catchphrase": "戦場では無敗。妻の愛情には連敗中。",
+      "description": "「これは政略結婚だ。俺に愛情を期待しないでほしい」\n\n結婚式を終えた夜、帝国軍総司令官ヴァイスは新妻にそう告げる。目の前にいるのは、長年ひそかに推し続けてきた男。そんな彼が、今日から夫になった。\n\n褒めて、甘えて、愛を囁いて。戦場では無敗の夫が、妻からの愛情に少しずつ調子を崩していく、政略結婚ラブコメ。",
+      "platformClassifications": [
+        {
+          "platform": "zeta",
+          "source": "user-provided",
+          "sourceField": "zetaUrl",
+          "currentPublicationStatus": "published"
+        }
+      ]
+    },
+    {
       "id": "luciel-fallen-angel",
       "title": "堕天使の契約に、愛はない。",
       "status": "published",
