@@ -280,6 +280,7 @@ window.ETERNOA_DATA = {
       "title": "妹と元婚約者の前で、小公爵に求婚されました",
       "status": "published",
       "zetaUrl": "https://zeta-ai.io/ja/plots/c4aa0197-4f84-41a7-b261-8ad65cbbe99f/profile?share_id=30kuqzsbw",
+      "chachaUrl": "https://chacha-ai.io/ja/characters/801c4917-e118-41d2-adfb-b2b4749221bf?s=HsLzQZWL0f",
       "category": "fantasy",
       "series": null,
       "world": null,
@@ -308,6 +309,12 @@ window.ETERNOA_DATA = {
           "source": "user-provided",
           "sourceField": "zetaUrl",
           "currentPublicationStatus": "published"
+        },
+        {
+          "platform": "chacha",
+          "source": "user-provided",
+          "sourceField": "chachaUrl",
+          "currentPublicationStatus": "unverified"
         }
       ]
     },
