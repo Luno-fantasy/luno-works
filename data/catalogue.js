@@ -2686,7 +2686,6 @@ window.ETERNOA_DATA = {
       "id": "hated-actor",
       "title": "嫌われ俳優は、君の前でだけ演じない。",
       "status": "published",
-      "zetaUrl": "https://chacha-ai.io/ja/characters/985e2068-3296-4de0-bf7a-929ed78946b2",
       "category": "modern-romance",
       "series": null,
       "world": null,
@@ -2709,14 +2708,8 @@ window.ETERNOA_DATA = {
       "releaseDate": "2026.07.30",
       "isNew": false,
       "description": "若手俳優への暴力疑惑で炎上し、契約解除寸前となった実力派俳優・一条朱臣。\n\n主演映画の公開まで残り三か月。{{user}}は、彼の新任専属マネージャーに任命される。\n\n無愛想で毒舌な朱臣は、{{user}}を事務所から送り込まれた監視役だと警戒する。\n\nそれでも噂ではなく事実を見て接するうち、{{user}}は誰にも本音を見せなかった彼の、唯一の理解者になっていく。",
-      "platformClassifications": [
-        {
-          "platform": "chacha",
-          "source": "recorded-url",
-          "sourceField": "zetaUrl",
-          "currentPublicationStatus": "unverified"
-        }
-      ]
+      "platformClassifications": [],
+      "archiveOnly": true
     },
     {
       "id": "black-dragon",
