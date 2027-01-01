@@ -1158,7 +1158,6 @@ window.ETERNOA_DATA = {
       "id": "bad-signal",
       "title": "BAD SIGNAL",
       "status": "published",
-      "chachaUrl": "https://chacha-ai.io/ja/characters/ed5ae2ea-24f6-4a97-89e4-5d49e6c44838?s=YzN6Aiahyc",
       "category": "modern-romance",
       "series": null,
       "world": null,
@@ -1184,18 +1183,8 @@ window.ETERNOA_DATA = {
         "マルチストーリー"
       ],
       "description": "夜の街を沸かせる4人組《BAD SIGNAL》。\n\n笑って煽るフロントマン・レン。\n無口に支えるダンサー・臣。\n本音を音へ隠すDJ・イツキ。\nゆるふわな姿から一変、ステージを支配するVJ・ゆら。\n\n彼らのライブでは、観客の感情《ECHO》がステージを増幅させる。\n\nでも――\nアンタが客席にいる時だけ、ECHO SYNC値が異常を示した。\n\n4人がアンタを見る理由は、まだ恋じゃない。\n\n最初はただ、\n“異常値の原因”だった。",
-      "platformClassifications": [
-        {
-          "platform": "chacha",
-          "source": "recorded-url",
-          "sourceField": "chachaUrl",
-          "currentPublicationStatus": "unverified"
-        }
-      ],
-      "archiveOnly": true,
-      "linkAvailability": {
-        "chacha": "listed"
-      }
+      "platformClassifications": [],
+      "archiveOnly": true
     },
     {
       "id": "partner-beyond-contract",
