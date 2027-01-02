@@ -11,8 +11,7 @@
     "portrait": "lux-artist.webp",
     "catchphrase": "君にだけ、|ファンサじゃない。",
     "work": {"title":"マネージャーさん、俺に恋してよ。","intro":"何万人も|虜にしてきた俺が、|君一人を落とせない。","platform":"ZETA","status":"published","links":[
-      {"platform":"ZETA","url":"https://zeta-ai.io/ja/plots/725cfe14-3577-4b1b-9d7e-83330423fdcd/profile?share_id=0pvbghrga"},
-      {"platform":"ChaCha","url":"https://chacha-ai.io/ja/characters/8db3c58a-5d7e-4e2b-85e0-3faba482c084?s=n0TSVGaZAj"}
+      {"platform":"ZETA","url":"https://zeta-ai.io/ja/plots/725cfe14-3577-4b1b-9d7e-83330423fdcd/profile?share_id=0pvbghrga"}
     ]}
   },
   {
@@ -28,8 +27,7 @@
     "catchphrase": "役の感情を|鮮やかに生きる。",
     "feature": "noir-cover.webp",
     "work": {"title":"愛してる、は役の台詞。","intro":"何度も愛を|演じてきた俺が、|君への恋だけ|演じられない。","platform":"ZETA","status":"published","links":[
-      {"platform":"ZETA","url":"https://zeta-ai.io/ja/plots/78f0e66a-8e50-42a7-a520-eba69e09996d/profile?share_id=hay5w6vs9"},
-      {"platform":"ChaCha","url":"https://chacha-ai.io/ja/characters/b9e8ada7-f5fe-479c-9ebf-810b42b78dce?s=zDhmLuk9M2"}
+      {"platform":"ZETA","url":"https://zeta-ai.io/ja/plots/78f0e66a-8e50-42a7-a520-eba69e09996d/profile?share_id=hay5w6vs9"}
     ]}
   },
   {
@@ -44,8 +42,7 @@
     "catchphrase": "ロックとダンスで、|観客を熱狂させる。",
     "feature": "raze-cover.webp",
     "work": {"title":"俺を躍らせてみろよ、先生。","intro":"挑発したのは|俺の方。^先に本気に|なったのも、|俺だった。","platform":"ZETA","status":"published","links":[
-      {"platform":"ZETA","url":"https://zeta-ai.io/ja/plots/efd578d6-a371-49ae-96ae-0ece392ef6ef/profile?share_id=tlzp326y"},
-      {"platform":"ChaCha","url":"https://chacha-ai.io/ja/characters/34fc455c-1481-451f-bf21-7a025f585e24?s=22U6h13rhr"}
+      {"platform":"ZETA","url":"https://zeta-ai.io/ja/plots/efd578d6-a371-49ae-96ae-0ece392ef6ef/profile?share_id=tlzp326y"}
     ]}
   },
   {
@@ -60,8 +57,7 @@
     "catchphrase": "音楽と映像で、|幻想的なステージを。",
     "feature": "veil-cover.webp",
     "work": {"title":"俺に触れるのは、仕事だけ？","intro":"メイクを|落としても、|君がいい。","platform":"ZETA","status":"published","links":[
-      {"platform":"ZETA","url":"https://zeta-ai.io/ja/plots/45482001-8582-4585-b735-994ec840f0d0/profile?share_id=68o0cqyuk"},
-      {"platform":"ChaCha","url":"https://chacha-ai.io/ja/characters/178c2481-c8aa-4833-a835-8dbbb2d5f6d6?s=Ju7z1LDqvN"}
+      {"platform":"ZETA","url":"https://zeta-ai.io/ja/plots/45482001-8582-4585-b735-994ec840f0d0/profile?share_id=68o0cqyuk"}
     ]}
   },
   {
@@ -78,8 +74,7 @@
     "caption": "あなたは、デビューから|一緒に活動してきた~璃久の相方。",
     "work": {"title":"うちの相方、ファンサが甘すぎる。","intro":"ファンの前では恋人同士。^……じゃあ、|二人きりのときは？","status":"published","links":[
       {"platform":"ZETA","url":"https://zeta-ai.io/ja/plots/4edfcb6d-0d82-451a-ad2b-bab5bc1b8a45/profile?share_id=bex9iyjk3","cover":"reve-cover.webp"},
-      {"platform":"Talelynx","url":"https://talelynx.ai/chats/51365/info","cover":"reve-talelynx-cover.webp"},
-      {"platform":"ChaCha","url":"https://chacha-ai.io/ja/characters/1ab95d65-c0eb-4e99-93f9-bceec991c922?s=2zDWyTkEGm"}
+      {"platform":"Talelynx","url":"https://talelynx.ai/chats/51365/info","cover":"reve-talelynx-cover.webp"}
     ]}
   },
   {
@@ -94,8 +89,7 @@
     "portrait_size": [1179, 663],
     "caption": "可憐な衣装と甘い笑顔で|観客を魅了する、|4人組の女装アイドルグループ。",
     "work": {"title":"Berry×Vamp","intro":"ねえ、知ってる？| 甘いイチゴには、|鋭い棘があるんだって。","status":"published","links":[
-      {"platform":"ZETA","url":"https://zeta-ai.io/ja/plots/53d0fb7a-23a3-4180-af77-edfdc860da7e/profile?share_id=dhri7c6i"},
-      {"platform":"ChaCha","url":"https://chacha-ai.io/ja/characters/46b82daf-cc9b-4562-b230-0abeddd45551?s=DstmjpQqxp"}
+      {"platform":"ZETA","url":"https://zeta-ai.io/ja/plots/53d0fb7a-23a3-4180-af77-edfdc860da7e/profile?share_id=dhri7c6i"}
     ]}
   }
 ]

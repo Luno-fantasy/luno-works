@@ -381,15 +381,8 @@ window.ETERNOA_DATA = {
           "source": "user-provided",
           "sourceField": "zetaUrl",
           "currentPublicationStatus": "published"
-        },
-        {
-          "platform": "chacha",
-          "source": "user-provided",
-          "sourceField": "chachaUrl",
-          "currentPublicationStatus": "published"
         }
-      ],
-      "chachaUrl": "https://chacha-ai.io/ja/characters/178c2481-c8aa-4833-a835-8dbbb2d5f6d6?s=Ju7z1LDqvN"
+      ]
     },
     {
       "id": "raze-kiryu-jin",
@@ -421,15 +414,8 @@ window.ETERNOA_DATA = {
           "source": "user-provided",
           "sourceField": "zetaUrl",
           "currentPublicationStatus": "published"
-        },
-        {
-          "platform": "chacha",
-          "source": "user-provided",
-          "sourceField": "chachaUrl",
-          "currentPublicationStatus": "published"
         }
-      ],
-      "chachaUrl": "https://chacha-ai.io/ja/characters/34fc455c-1481-451f-bf21-7a025f585e24?s=22U6h13rhr"
+      ]
     },
     {
       "id": "noir-mikado-reiji",
@@ -461,15 +447,8 @@ window.ETERNOA_DATA = {
           "source": "user-provided",
           "sourceField": "zetaUrl",
           "currentPublicationStatus": "published"
-        },
-        {
-          "platform": "chacha",
-          "source": "user-provided",
-          "sourceField": "chachaUrl",
-          "currentPublicationStatus": "published"
         }
-      ],
-      "chachaUrl": "https://chacha-ai.io/ja/characters/b9e8ada7-f5fe-479c-9ebf-810b42b78dce?s=zDhmLuk9M2"
+      ]
     },
     {
       "id": "lux-amagi-yo-manager",
@@ -501,15 +480,8 @@ window.ETERNOA_DATA = {
           "source": "user-provided",
           "sourceField": "zetaUrl",
           "currentPublicationStatus": "published"
-        },
-        {
-          "platform": "chacha",
-          "source": "user-provided",
-          "sourceField": "chachaUrl",
-          "currentPublicationStatus": "published"
         }
-      ],
-      "chachaUrl": "https://chacha-ai.io/ja/characters/8db3c58a-5d7e-4e2b-85e0-3faba482c084?s=n0TSVGaZAj"
+      ]
     },
     {
       "id": "gard-fenrick-iron-fang",
@@ -602,15 +574,8 @@ window.ETERNOA_DATA = {
           "source": "recorded-url",
           "sourceField": "zetaUrl",
           "currentPublicationStatus": "unverified"
-        },
-        {
-          "platform": "chacha",
-          "source": "user-provided",
-          "sourceField": "chachaUrl",
-          "currentPublicationStatus": "published"
         }
-      ],
-      "chachaUrl": "https://chacha-ai.io/ja/characters/1ab95d65-c0eb-4e99-93f9-bceec991c922?s=2zDWyTkEGm"
+      ]
     },
     {
       "id": "washio-taiga-okusama-ni-muchu",
@@ -1699,16 +1664,9 @@ window.ETERNOA_DATA = {
           "sourceFile": "data/platform-filter.js",
           "note": "旧サイトでZETA分類。URLおよび現在の公開状況は未確認。",
           "currentPublicationStatus": "unverified"
-        },
-        {
-          "platform": "chacha",
-          "source": "user-provided",
-          "sourceField": "chachaUrl",
-          "currentPublicationStatus": "published"
         }
       ],
-      "releaseDate": "2026.04.20",
-      "chachaUrl": "https://chacha-ai.io/ja/characters/46b82daf-cc9b-4562-b230-0abeddd45551?s=DstmjpQqxp"
+      "releaseDate": "2026.04.20"
     },
     {
       "id": "forget-you-save-world",
