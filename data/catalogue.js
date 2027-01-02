@@ -1892,7 +1892,6 @@ window.ETERNOA_DATA = {
     },
     {
       "id": "only-mean-to-you",
-      "zetaUrl": "https://zeta-ai.io/ja/plots/0cef7d39-aa82-4226-abcc-e1bdb49bb8bc/profile?share_id=is12kafuo",
       "title": "全員、君にだけ意地悪。",
       "status": "published",
       "category": "modern-romance",
@@ -1906,16 +1905,9 @@ window.ETERNOA_DATA = {
       "tags": [],
       "description": "学年でも有名な四人組に、なぜか気に入られてしまったあなた。\n\n明るい人気者の天音湊、冷静で意地悪な優等生・白瀬雪兎、距離感がおかしい黒崎蓮、掴みどころのない蒼井瑠唯。\n\n昼休みも、放課後も、帰り道も。顔を合わせればからかわれて、振り回されてばかり。\n\n「また赤くなった」「可愛い反応」「逃げるなって」「見てて飽きないな」\n\n本当に最悪。……なのに。\n\n誰よりも先に変化に気づき、誰よりも近くで笑ってくれる彼らを、いつしか特別に思い始めていた。\n\nただの悪戯だった言葉も、何気ない視線も、少しずつ違う意味を持ち始める。\n\n四人の意地悪な彼らと始まる、甘く騒がしい学園恋愛。",
       "isNew": false,
-      "platformClassifications": [
-        {
-          "platform": "zeta",
-          "source": "legacy-zeta-classification",
-          "sourceFile": "data/platform-filter.js",
-          "note": "旧サイトでZETA分類。URLおよび現在の公開状況は未確認。",
-          "currentPublicationStatus": "unverified"
-        }
-      ],
-      "releaseDate": "2026.05.29"
+      "platformClassifications": [],
+      "releaseDate": "2026.05.29",
+      "archiveOnly": true
     },
     {
       "id": "day-and-night",
@@ -2101,7 +2093,6 @@ window.ETERNOA_DATA = {
     },
     {
       "id": "gunpowder-rain",
-      "zetaUrl": "https://zeta-ai.io/ja/plots/84fa4483-b6d6-4daf-bacc-3bee3bea47a1/profile?share_id=gjd9n4sao",
       "title": "硝煙は、雨の日の君の香りがした",
       "status": "published",
       "category": "fantasy",
@@ -2117,16 +2108,9 @@ window.ETERNOA_DATA = {
       "tags": [],
       "description": "硝煙は、雨の日の君の香りがした\n\nこの世界で唯一、信じられた人。\nその人を失った日、男は優しさを捨てた。\n\n裏社会に生きるディランにとって、{{user}}は泥沼のような世界に差し込んだ、清らかな光だった。\n\n無愛想で孤独な彼を優しく包み込み、初めて自分自身の幸せを願わせてくれた存在。\n\nけれど、運命は残酷だった。\n\n{{user}}はヴァンパイアへと変えられ、ディランの目の前から姿を消した。\n\n――以来、彼は変わった。\n優しさを捨て、鋼の心を手に入れた。\n\n誰も信じず、誰にも心を許さない。\n\nそれでも、彼が密かに持ち歩く銀のペンダントには、人間だった頃の{{user}}の写真が収められている。\n\n再会した相手が自分を忘れていようとも、彼だけは忘れられない。\n\n失ったはずの愛が、再び彼の前に現れる。\nそれは救いか、それとも新たな呪縛か。",
       "isNew": false,
-      "platformClassifications": [
-        {
-          "platform": "zeta",
-          "source": "legacy-zeta-classification",
-          "sourceFile": "data/platform-filter.js",
-          "note": "旧サイトでZETA分類。URLおよび現在の公開状況は未確認。",
-          "currentPublicationStatus": "unverified"
-        }
-      ],
-      "releaseDate": "2026.04.24"
+      "platformClassifications": [],
+      "releaseDate": "2026.04.24",
+      "archiveOnly": true
     },
     {
       "id": "doctor-felone-heart",
